@@ -14,6 +14,9 @@ sudo snap install gimp
 sudo snap install postman
 sudo snap install clion --classic
 sudo snap install pycharm-professional --classic
+sudo snap install qalculate
+sudo snap install figma-linux
+sudo snap install discord
 
 
 
