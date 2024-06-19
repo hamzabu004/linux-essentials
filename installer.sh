@@ -14,7 +14,10 @@ sudo snap install pycharm-professional --classic
 sudo snap install qalculate
 sudo snap install figma-linux
 sudo snap install discord
-
+sudo snap install openboard
+sudo snap install onlyoffice-desktopeditors
+sudo snap install spotify
+sudo snap install datagrip --classic
 
 # install FDM
 wget https://files2.freedownloadmanager.org/6/latest/freedownloadmanager.deb
