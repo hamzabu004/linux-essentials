@@ -1,28 +1,76 @@
-# installing snap
+#reqs
+sudo apt install ffmpeg
+
+
+
+# adding repos
 sudo mv /etc/apt/preferences.d/nosnap.pref ~/Documents/nosnap.backup
+sudo add-apt-repository ppa:alexlarsson/flatpak.
+sudo add-apt-repository ppa:hluk/copyq
+# github CLI
+(type -p wget >/dev/null || (sudo apt update && sudo apt-get install wget -y)) \
+&& sudo mkdir -p -m 755 /etc/apt/keyrings \
+&& wget -qO- https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo tee /etc/apt/keyrings/githubcli-archive-keyring.gpg > /dev/null \
+&& sudo chmod go+r /etc/apt/keyrings/githubcli-archive-keyring.gpg \
+&& echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null 
+
+
+
 sudo apt update
+
+sudo apt install flatpak
 sudo apt install snapd
 
+#install Warp CLI
+wget https://releases.warp.dev/stable/v0.2024.07.23.08.02.stable_01/warp-terminal_0.2024.07.23.08.02.stable.01_amd64.deb
+sudo dpkg -i warp-terminal_0.2024.07.23.08.02.stable.01_amd64.deb
 
-sudo snap install code-insiders --classic
+
+
+#install chrome
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo dpkg -i google-chrome-stable_current_amd64.deb
+
+
+#JetBrains Toolbox
+wget https://download-cdn.jetbrains.com/toolbox/jetbrains-toolbox-2.4.1.32573.tar.gz
+sudo tar -xzf jetbrains-toolbox-2.4.1.32573.tar.gz
+cd jetbrains-toolbox-2.4.1.32573
+sudo chmod +x jetbrains-toolbox
+./jetbrains-toolbox
+cd ..
+
+
+
+#apt repos
+sudo apt install copyq
+sudo apt-get install git 
+sudo apt-get install libsfml-dev
+sudo apt-get install cbm
+sudo apt-get install cmake
+sudo apt-get install gh -y
+
+
+# FlatPaks
+flatpak install flathub org.kde.okular
+flatpak install flathub ch.openboard.OpenBoard
+flatpak install flathub com.discordapp.Discord
+flatpak install flathub org.onlyoffice.desktopeditors
+
 sudo snap install node --classic
-sudo snap install okular
+sudo snap install code-insiders --classic
 sudo snap install gimp
 sudo snap install postman
-sudo snap install clion --classic
-sudo snap install pycharm-professional --classic
 sudo snap install qalculate
-sudo snap install figma-linux
-sudo snap install discord
-sudo snap install openboard
-sudo snap install onlyoffice-desktopeditors
-sudo snap install spotify
-sudo snap install datagrip --classic
 
-# install FDM
-wget https://files2.freedownloadmanager.org/6/latest/freedownloadmanager.deb
-sudo dpkg -i freedownloadmanager.deb
-rm ./freedownloadmanager.deb
+
+# install XDM
+wget https://github.com/subhra74/xdm/releases/download/8.0.29/xdman_gtk_8.0.29_amd64.deb
+sudo dpkg -i xdman_gtk_8.0.29_amd64.deb
+
+
+
+
 
 # docker installation
 # Add Docker's official GPG key:
@@ -40,19 +88,13 @@ echo \
 sudo apt-get update
 
 
-# Copy Q
-sudo add-apt-repository ppa:hluk/copyq
-sudo apt update
-sudo apt install copyq
 
 
-# github CLI
-(type -p wget >/dev/null || (sudo apt update && sudo apt-get install wget -y)) \
-&& sudo mkdir -p -m 755 /etc/apt/keyrings \
-&& wget -qO- https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo tee /etc/apt/keyrings/githubcli-archive-keyring.gpg > /dev/null \
-&& sudo chmod go+r /etc/apt/keyrings/githubcli-archive-keyring.gpg \
-&& echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null \
-&& sudo apt update \
-&& sudo apt install gh -y
-sudo apt update
-sudo apt install gh
+
+
+
+rm xdman_gtk_8.0.29_amd64.deb
+sudo rm warp-terminal_0.2024.07.23.08.02.stable.01_amd64.deb
+sudo rm google-chrome-stable_current_amd64.deb
+sudo rm -rf jetbrains-toolbox-2.4.1.32573
+sudo rm jetbrains-toolbox-2.4.1.32573.tar.gz 
