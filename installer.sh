@@ -81,8 +81,9 @@ sudo dpkg -i xdman_gtk_8.0.29_amd64.deb
 
 
 
-
-
+# docker install
+wget https://desktop.docker.com/linux/main/amd64/docker-desktop-amd64.deb
+sudo dpkg -i docker-desktop-amd64.deb
 
 
 
@@ -92,3 +93,4 @@ sudo rm warp-terminal_0.2024.07.23.08.02.stable.01_amd64.deb
 sudo rm google-chrome-stable_current_amd64.deb
 sudo rm -rf jetbrains-toolbox-2.4.1.32573
 sudo rm jetbrains-toolbox-2.4.1.32573.tar.gz 
+sudo rm docker-desktop-amd64.deb
