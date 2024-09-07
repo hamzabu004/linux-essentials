@@ -5,7 +5,7 @@ sudo apt install ffmpeg
 
 # adding repos
 sudo mv /etc/apt/preferences.d/nosnap.pref ~/Documents/nosnap.backup
-sudo add-apt-repository ppa:alexlarsson/flatpak.
+sudo add-apt-repository ppa:alexlarsson/flatpak
 sudo add-apt-repository ppa:hluk/copyq
 # github CLI
 (type -p wget >/dev/null || (sudo apt update && sudo apt-get install wget -y)) \
