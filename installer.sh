@@ -30,6 +30,8 @@ sudo apt update
 
 sudo apt install flatpak
 sudo apt install snapd
+sudo apt-get install typecatcher
+
 
 #install Warp CLI
 wget https://releases.warp.dev/stable/v0.2024.07.23.08.02.stable_01/warp-terminal_0.2024.07.23.08.02.stable.01_amd64.deb
