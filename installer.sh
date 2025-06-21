@@ -49,6 +49,8 @@ sudo apt-get install typecatcher -y
 sudo apt install cloudflare-warp -y
 sudo apt-get install inkscape -y
 sudo apt install nodejs -y
+sudo apt install npm -y
+
 
 
 # FlatPaks
