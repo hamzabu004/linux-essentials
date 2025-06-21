@@ -49,7 +49,8 @@ sudo apt-get install cmake
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 sudo apt-get install typecatcher
 sudo apt install cloudflare-warp
- sudo apt-get install inkscape
+sudo apt-get install inkscape
+sudo apt-get install inkscape
 
 # FlatPaks
 flatpak install flathub org.kde.okular
@@ -57,13 +58,12 @@ flatpak install flathub ch.openboard.OpenBoard
 flatpak install flathub com.discordapp.Discord
 flatpak install flathub org.onlyoffice.desktopeditors
 flatpak install flathub com.github.xournalpp.xournalpp
+flatpak install flathub com.getpostman.Postman
 
 sudo snap install node --classic
 sudo snap install code-insiders --classic
 sudo snap install gimp
-sudo snap install postman
-sudo snap install qalculate
-sudo apt-get install inkscape
+
 
 # install XDM
 wget https://github.com/subhra74/xdm/releases/download/8.0.29/xdman_gtk_8.0.29_amd64.deb
