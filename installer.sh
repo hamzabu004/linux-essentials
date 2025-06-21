@@ -54,14 +54,14 @@ sudo apt install nodejs -y
 
 
 # FlatPaks
-flatpak install flathub org.kde.okular
-flatpak install flathub ch.openboard.OpenBoard
-flatpak install flathub com.discordapp.Discord
-flatpak install flathub org.onlyoffice.desktopeditors
-flatpak install flathub com.github.xournalpp.xournalpp
-flatpak install flathub com.getpostman.Postman
-flatpak install flathub com.visualstudio.code
-flatpak install flathub org.gimp.GIMP
+flatpak install flathub org.kde.okular -y
+flatpak install flathub ch.openboard.OpenBoard -y
+flatpak install flathub com.discordapp.Discord -y
+flatpak install flathub org.onlyoffice.desktopeditors -y
+flatpak install flathub com.github.xournalpp.xournalpp -y
+flatpak install flathub com.getpostman.Postman -y
+flatpak install flathub com.visualstudio.code -y
+flatpak install flathub org.gimp.GIMP -y
 
 
 # install XDM
