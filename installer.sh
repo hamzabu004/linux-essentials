@@ -41,16 +41,17 @@ cd ..
 
 
 #apt repos
-sudo apt install copyq
-sudo apt-get install git 
-sudo apt-get install libsfml-dev
-sudo apt-get install cbm
-sudo apt-get install cmake
-sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
-sudo apt-get install typecatcher
-sudo apt install cloudflare-warp
-sudo apt-get install inkscape
-sudo apt-get install inkscape
+sudo apt install copyq -y
+sudo apt-get install git -y
+sudo apt-get install libsfml-dev -y
+sudo apt-get install cbm -y
+sudo apt-get install cmake -y
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
+sudo apt-get install typecatcher -y
+sudo apt install cloudflare-warp -y
+sudo apt-get install inkscape -y
+sudo apt install nodejs -y
+
 
 # FlatPaks
 flatpak install flathub org.kde.okular
@@ -59,10 +60,8 @@ flatpak install flathub com.discordapp.Discord
 flatpak install flathub org.onlyoffice.desktopeditors
 flatpak install flathub com.github.xournalpp.xournalpp
 flatpak install flathub com.getpostman.Postman
-
-sudo snap install node --classic
-sudo snap install code-insiders --classic
-sudo snap install gimp
+flatpak install flathub com.visualstudio.code
+flatpak install flathub org.gimp.GIMP
 
 
 # install XDM
