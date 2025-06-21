@@ -26,8 +26,6 @@ echo \
 sudo apt update
 
 sudo apt install flatpak
-sudo apt install snapd
-
 
 
 #JetBrains Toolbox
