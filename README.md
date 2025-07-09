@@ -3,3 +3,4 @@
 
 ### Todos
 - Add option so that user can choose which softwares to install
+- Error handling 
