@@ -63,7 +63,8 @@ flatpak install flathub com.getpostman.Postman -y
 flatpak install flathub com.visualstudio.code -y
 flatpak install flathub org.gimp.GIMP -y
 flatpak install flathub org.kde.kdenlive -y
-flatpak install flathub com.dec05eba.gpu_screen_recorder - y
+flatpak install flathub org.flameshot.Flameshot -y
+flatpak install flathub com.dec05eba.gpu_screen_recorder -y
 
 
 # install XDM
