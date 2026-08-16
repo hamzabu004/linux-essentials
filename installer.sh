@@ -66,21 +66,12 @@ flatpak install flathub org.kde.kdenlive -y
 flatpak install flathub org.flameshot.Flameshot -y
 flatpak install flathub com.dec05eba.gpu_screen_recorder -y
 
-
-# install XDM
-wget https://github.com/subhra74/xdm/releases/download/8.0.29/xdman_gtk_8.0.29_amd64.deb
-sudo dpkg -i xdman_gtk_8.0.29_amd64.deb
-
-
-
 # docker install
 wget https://desktop.docker.com/linux/main/amd64/docker-desktop-amd64.deb
 sudo dpkg -i docker-desktop-amd64.deb
 
 
 
-
-rm xdman_gtk_8.0.29_amd64.deb
 sudo rm warp-terminal_0.2024.07.23.08.02.stable.01_amd64.deb
 sudo rm google-chrome-stable_current_amd64.deb
 sudo rm -rf jetbrains-toolbox-2.4.1.32573
